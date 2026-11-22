@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://averpress.com/sitemap.xml
+Sitemap: https://averpress.com/kras-vance/sitemap.xml
+Sitemap: https://averpress.com/lina-castelmare/sitemap.xml
+Sitemap: https://averpress.com/mila-fernsby/sitemap.xml
